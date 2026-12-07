@@ -3471,7 +3471,7 @@ async function openShare(){
 window.ahShareMonthReport=openShare;
 
 var vm=$('viewMonth'),tools=vm&&vm.closest('.tools');
-if(tools){var b=document.createElement('button');b.type='button';b.className='soft';b.id='ahRpBtn';b.textContent='📤 '+L('শেয়ার','Share');b.onclick=openShare;tools.appendChild(b)}
+/* v202: monthly-section Share button removed */
 
 whenTiles(function(tr){
   quickBackup(tr);
@@ -6808,9 +6808,30 @@ html body #ahSavPanel#ahSavPanel#ahSavPanel#ahSavPanel .sv-crown .ahi{font-size:
 html body #ahSavPanel#ahSavPanel#ahSavPanel#ahSavPanel .sv-empty .ahi{font-size:32px!important}
 .sv-box h3 .ahi{font-size:22px!important;margin-right:7px!important;vertical-align:-4px!important}
 html body #ahSavPanel#ahSavPanel#ahSavPanel#ahSavPanel .sv-btns button .ahi{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;width:auto!important;height:auto!important;border-radius:0!important}
-/* v196: Deposit/Withdraw never overlap - button group wraps under the name when narrow */
-html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px 10px!important}
-html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qn{flex:1 1 130px!important;min-width:0!important}
-html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qbs{display:flex!important;gap:8px!important;flex:1 1 auto!important;justify-content:flex-end!important;min-width:0!important}
-html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qbs .sv-qb{flex:1 1 0!important;grid-row:auto!important;grid-column:auto!important;width:auto!important;min-width:84px!important;height:34px!important;min-height:34px!important;padding:0 10px!important;font-size:13px!important;white-space:nowrap!important;display:flex!important;align-items:center!important;justify-content:center!important}
+/* v198: Deposit/Withdraw compact - small fixed-size buttons, wrap under the name only when too narrow */
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px 8px!important;padding:8px 10px!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qn{flex:1 1 110px!important;min-width:0!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qbs{display:flex!important;gap:6px!important;flex:0 0 auto!important;justify-content:flex-end!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qrow .sv-qbs .sv-qb{flex:0 0 auto!important;grid-row:auto!important;grid-column:auto!important;width:auto!important;min-width:60px!important;height:26px!important;min-height:26px!important;padding:0 9px!important;font-size:11.5px!important;font-weight:700!important;line-height:1!important;white-space:nowrap!important;display:flex!important;align-items:center!important;justify-content:center!important}
+/* v200: total deposited / withdrawn boxes smaller (compact) */
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-qcols{gap:6px!important;margin-top:8px!important;padding-top:8px!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side{padding:7px 10px!important;border-radius:12px!important;gap:2px!important;min-height:0!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-sh{font-size:13px!important;font-weight:800!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-tot{padding:1px 0 3px!important;gap:0!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-tot small{font-size:11px!important;line-height:1.25!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-tot b{font-size:16px!important;line-height:1.2!important;font-weight:900!important;white-space:nowrap!important}
+/* v199: Total deposit/withdraw boxes show the latest transaction again (one line each) */
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-sr{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:0!important;margin-top:3px!important;padding-top:3px!important;border-top:1px dashed #8aa89622!important;line-height:1.2!important;min-width:0!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-sr b{font-size:12px!important;font-weight:800!important}
+html body #ahSavTop#ahSavTop#ahSavTop#ahSavTop .sv-side .sv-sr small{font-size:10px!important;text-align:left!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important;flex:none!important}
 </style>
+<style id="ah-v201-header">
+/* v201: top green header box smaller (logo, title, subtitle, theme button) */
+html body header{padding-top:calc(10px + env(safe-area-inset-top,0px))!important;padding-bottom:12px!important;padding-left:16px!important;padding-right:16px!important;gap:8px!important;border-radius:0 0 18px 18px!important}
+html body header h1.brandH{font-size:19px!important;line-height:1.2!important;gap:8px!important;margin:0!important}
+html body header .brandLogo{width:30px!important;height:30px!important}
+html body header small{font-size:10.5px!important;line-height:1.25!important;margin-top:2px!important;display:block}
+html body header .actions button{min-width:34px!important;min-height:34px!important;padding:5px 8px!important;font-size:14px!important;border-radius:11px!important}
+html body header:after{width:130px!important;height:130px!important;top:-80px!important}
+</style>
+<style id="ah-v202-noshare">#ahRpBtn{display:none!important}</style>
