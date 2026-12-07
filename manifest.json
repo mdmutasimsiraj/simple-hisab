@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Simple hisab",
+  "short_name": "Simple hisab",
+  "description": "সহজ ব্যক্তিগত আয়-ব্যয়, সঞ্চয়, ধার-দেনা ও রিপোর্ট",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#f9fffb",
+  "theme_color": "#176b45",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
