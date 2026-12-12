@@ -1,5 +1,5 @@
-/* Simple Hisab — Service Worker (cache v207) */
-const CACHE = 'simple-hisab-v207';
+/* Simple Hisab — Service Worker (cache v209) */
+const CACHE = 'simple-hisab-v209';
 
 /* অ্যাপ চালাতে যা যা লাগে (সব ফাইল অ্যাপের ফোল্ডারেই আছে) */
 const PRECACHE = [
